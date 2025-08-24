@@ -5,7 +5,6 @@ const { v4: uuidv4 } = require("uuid");
 module.exports = (io) => {
   const router = express.Router();
 
-  // ✅ Create a new poll
   router.post("/", async (req, res) => {
     try {
       const { question, options, expiry } = req.body;
